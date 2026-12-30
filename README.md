@@ -1,4 +1,4 @@
-<img src="images/header.png" width="100%" alt="Kadija Barrie. Data science with a marketing brain. A bar chart made of lipsticks under a spotlight.">
+<img src="images/header-tech.png" width="100%" alt="Kadija Barrie. Data science with a marketing brain. A pink laptop under a spotlight, with code and a rising chart on its screen.">
 
 I'm Kadija, an MSc Data Science student with a 2:1 in Marketing and Advertising. I care about two questions: what does the data say, and what will people actually do about it?
 
