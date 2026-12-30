@@ -24,7 +24,7 @@ I'm building my portfolio in the open, so you'll see the process here as well as
 
 I handled the strategy, scripts, editing and analytics for Theeconfessional, and the community and content for Karen. The YouTube channel also reached more than 11,100 hours of watch time in the same 28 days.
 
-**Since then, without posting:** Theeconfessional has passed 3.3M total views and has 2,680 subscribers, three weeks after my last upload (to 29 December 2026). Karen on TikTok has reached 2.4M views and 15,200+ followers after about two weeks without a new post (to 28 December 2026).
+**Since then, without posting:** Theeconfessional gained over 1.2M views after my last upload on 9 December 2026, taking it past 3.3M in total by 29 December. Karen on TikTok gained over 1,800 followers after my last post on 4 December, reaching 15,200+ by 28 December.
 
 ## Coming next
 
