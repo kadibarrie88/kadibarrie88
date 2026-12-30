@@ -1,0 +1,41 @@
+<img src="images/banner.png" width="100%" alt="Kadija Barrie. Data science with a marketing brain. Portrait of Kadija in a black blazer.">
+
+I'm Kadija, an MSc Data Science student with a 2:1 in Marketing and Advertising. I care about two questions: what does the data say, and what will people actually do about it?
+
+I'm building my portfolio in the open, so you'll see the process here as well as the finished work.
+
+## Apps I'm building
+
+<img src="images/rituelme.png" width="100%" alt="rituelme app icon, a lotus. Skincare advice that starts with your own skin. In development.">
+
+**rituelme.** by Kay Beauté is a web app prototype designed to spot visible skin concerns and use them to shape personal skincare recommendations. It includes ingredient analysis, product scanning, hydration tracking and skin journaling. I took it from research through to building.
+
+<img src="images/kidbyte.png" width="100%" alt="Kidbyte's robot, Mr Tech. Learn, code, create and play. In development.">
+
+**Kidbyte** is a learning app that teaches children to code through lessons, missions and an arcade. I'm also planning a 30 day study of whether gamified learning supports children's skills. Three children will take part with parental consent. It's exploratory, and the findings will guide what I improve.
+
+## Audiences I've grown
+
+<img src="images/growth.png" width="100%" alt="Theeconfessional on YouTube: 2M+ organic views and 1,700+ new subscribers in 28 days with no paid ads. Karen on TikTok: 2M+ views and 13,900+ organic followers.">
+
+I handled the strategy, scripts, editing and analytics for Theeconfessional, and the community and content for Karen. The YouTube channel also reached more than 11,100 hours of watch time in the same 28 days.
+
+## Coming next
+
+| Project | The question it answers |
+| :-- | :-- |
+| Ad click quality | Which ad clicks are wasting money? |
+| Beauty shop churn | Which customers are about to leave? |
+| Marketing budget model | Where should a brand spend next? |
+
+## My toolkit
+
+**Tools:** Python, R and SQL
+
+**Methods:** statistical analysis, data visualisation, performance measurement and research design
+
+**From marketing:** content strategy, community building and analytics
+
+---
+
+<sub>Every project here will say where its data came from and what it can't tell you.</sub>
