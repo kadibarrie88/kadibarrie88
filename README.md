@@ -12,7 +12,7 @@ I'm building my portfolio in the open, so you'll see the process here as well as
 
 <img src="images/kidbyte.png" width="100%" alt="Kidbyte's robot, Mr Tech. Learn, code, create and play. In development.">
 
-**Kidbyte** is a learning app that teaches children to code through lessons, missions and an arcade. I'm also planning a 30 day study of whether gamified learning supports children's skills. Three children will take part with parental consent. It's exploratory, and the findings will guide what I improve.
+**Kidbyte** is a learning app that teaches children to code through lessons, missions and an arcade. I'm also planning a 30 day study of whether gamified learning supports children's skills. One child will take part with parental consent, starting in January 2027 and finishing in February. It's exploratory, and I'll share the findings here once the 30 days are up.
 
 <img src="images/dosekeeping.png" width="100%" alt="dosekeeping app icon, a capsule. Scan a medicine and check it against the ones you already take. In development.">
 
