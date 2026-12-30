@@ -20,9 +20,11 @@ I'm building my portfolio in the open, so you'll see the process here as well as
 
 ## Audiences I've grown
 
-<img src="images/growth.png" width="100%" alt="Theeconfessional on YouTube: 2M+ organic views and 1,700+ new subscribers in 28 days with no paid ads. Karen on TikTok: 2M+ views and 13,900+ organic followers.">
+<img src="images/growth-dec.png" width="100%" alt="Theeconfessional on YouTube: 2M+ organic views and 1,700+ new subscribers in 28 days with no paid ads. Karen on TikTok: 2M+ views and 13,900+ organic followers. Since then, without posting: 3.3M+ total YouTube views and 2,680 subscribers, 2.4M TikTok views and 15,200+ followers.">
 
 I handled the strategy, scripts, editing and analytics for Theeconfessional, and the community and content for Karen. The YouTube channel also reached more than 11,100 hours of watch time in the same 28 days.
+
+**Since then, without posting:** Theeconfessional has passed 3.3M total views and has 2,680 subscribers, three weeks after my last upload (to 29 December 2026). Karen on TikTok has reached 2.4M views and 15,200+ followers after about two weeks without a new post (to 28 December 2026).
 
 ## Coming next
 
