@@ -4,17 +4,17 @@ I'm Kadija, an MSc Data Science student with a 2:1 in Marketing and Advertising.
 
 I'm building my portfolio in the open, so you'll see the process here as well as the finished work.
 
-## Apps I'm building
+## Apps I've built
 
-<img src="images/rituelme.png" width="100%" alt="rituelme app icon, a lotus. Skincare advice that starts with your own skin. In development.">
+<img src="images/rituelme-built.png" width="100%" alt="rituelme app icon, a lotus. Skincare advice that starts with your own skin. Built.">
 
 **rituelme.** by Kay Beauté is a web app prototype designed to spot visible skin concerns and use them to shape personal skincare recommendations. It includes ingredient analysis, product scanning, hydration tracking and skin journaling. I took it from research through to building.
 
-<img src="images/kidbyte.png" width="100%" alt="Kidbyte's robot, Mr Tech. Learn, code, create and play. In development.">
+<img src="images/kidbyte-built.png" width="100%" alt="Kidbyte's robot, Mr Tech. Learn, code, create and play. Built.">
 
 **Kidbyte** is a learning app that teaches children to code through lessons, missions and an arcade. I'm also planning a 30 day study of whether gamified learning supports children's skills. One child will take part with parental consent, starting in January 2027 and finishing in February. It's exploratory, and I'll share the findings here once the 30 days are up.
 
-<img src="images/dosekeeping.png" width="100%" alt="dosekeeping app icon, a capsule. Scan a medicine and check it against the ones you already take. In development.">
+<img src="images/dosekeeping-built.png" width="100%" alt="dosekeeping app icon, a capsule. Scan a medicine and check it against the ones you already take. Built.">
 
 **dosekeeping.** is a medicine tracker with a built-in mix check. Scan the box and AI reads the name and ingredients, then the app compares them with your current medicines and allergies. It flags what could be dangerous together and what to ask a pharmacist about first. The checks are rules based on NHS medicine information, so they don't cover every medicine, and the app says when it doesn't recognise one. It supports a conversation with a pharmacist and doesn't replace one.
 
