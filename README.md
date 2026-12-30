@@ -14,6 +14,10 @@ I'm building my portfolio in the open, so you'll see the process here as well as
 
 **Kidbyte** is a learning app that teaches children to code through lessons, missions and an arcade. I'm also planning a 30 day study of whether gamified learning supports children's skills. Three children will take part with parental consent. It's exploratory, and the findings will guide what I improve.
 
+<img src="images/dosekeeping.png" width="100%" alt="dosekeeping app icon, a capsule. Scan a medicine and check it against the ones you already take. In development.">
+
+**dosekeeping.** is a medicine tracker with a built-in mix check. Scan the box and AI reads the name and ingredients, then the app compares them with your current medicines and allergies. It flags what could be dangerous together and what to ask a pharmacist about first. The checks are rules based on NHS medicine information, so they don't cover every medicine, and the app says when it doesn't recognise one. It supports a conversation with a pharmacist and doesn't replace one.
+
 ## Audiences I've grown
 
 <img src="images/growth.png" width="100%" alt="Theeconfessional on YouTube: 2M+ organic views and 1,700+ new subscribers in 28 days with no paid ads. Karen on TikTok: 2M+ views and 13,900+ organic followers.">
