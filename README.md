@@ -8,15 +8,19 @@ I'm building my portfolio in the open, so you'll see the process here as well as
 
 <img src="images/rituelme-built.png" width="100%" alt="rituelme app icon, a lotus. Skincare advice that starts with your own skin. Built.">
 
-**rituelme.** by Kay Beauté is a web app prototype designed to spot visible skin concerns and use them to shape personal skincare recommendations. It includes ingredient analysis, product scanning, hydration tracking and skin journaling. I took it from research through to building.
+**rituelme.** by Kay Beauté is a web app prototype designed to spot visible skin concerns and use them to shape personal skincare recommendations. It includes ingredient analysis, product scanning, hydration tracking and skin journaling. I took it from research through to building. **[Test rituelme](https://kadijabarrie.netlify.app/rituelme/)**
 
 <img src="images/kidbyte-built.png" width="100%" alt="Kidbyte's robot, Mr Tech. Learn, code, create and play. Built.">
 
-**Kidbyte** is a learning app that teaches children to code through lessons, missions and an arcade. I'm also planning a 30 day study of whether gamified learning supports children's skills. One child will take part with parental consent, starting in January 2027 and finishing in February. It's exploratory, and I'll share the findings here once the 30 days are up.
+**Kidbyte** is a learning app that teaches children to code through lessons, missions and an arcade. I'm also planning a 30 day study of whether gamified learning supports children's skills. One child will take part with parental consent, starting in January 2027 and finishing in February. It's exploratory, and I'll share the findings here once the 30 days are up. **[Test Kidbyte](https://kadijabarrie.netlify.app/kidbyte/)**
 
 <img src="images/dosekeeping-built.png" width="100%" alt="dosekeeping app icon, a capsule. Scan a medicine and check it against the ones you already take. Built.">
 
-**dosekeeping.** is a medicine tracker with a built-in mix check. Scan the box and AI reads the name and ingredients, then the app compares them with your current medicines and allergies. It flags what could be dangerous together and what to ask a pharmacist about first. The checks are rules based on NHS medicine information, so they don't cover every medicine, and the app says when it doesn't recognise one. It supports a conversation with a pharmacist and doesn't replace one.
+**dosekeeping.** is a medicine tracker with a built-in mix check. Scan the box and your phone reads the name and ingredients, then the app compares them with your current medicines and allergies. It flags what could be dangerous together and what to ask a pharmacist about first. The checks are rules based on NHS medicine information, so they don't cover every medicine, and the app says when it doesn't recognise one. It supports a conversation with a pharmacist and doesn't replace one.
+
+I built it for adults from about 30 upwards, who often struggle with the tiny print on medicine boxes, and for people with lower health literacy who might not feel confident looking things up online. So it's simple on purpose, with big text, high contrast and read aloud. It's also for families supporting someone who finds it hard to manage their medicines alone: they can send a trusted person an update on missed doses, missed appointments and health scares. **[Test dosekeeping](https://kadijabarrie.netlify.app/dosekeeping/)**
+
+<sub>All three are working prototypes with made-up details, and there's no sign-up.</sub>
 
 ## Audiences I've grown
 
