@@ -4,6 +4,8 @@ I'm Kadija, an MSc Data Science student with a 2:1 in Marketing and Advertising.
 
 I'm building my portfolio in the open, so you'll see the process here as well as the finished work.
 
+**[See my portfolio](https://kadijabarrie.netlify.app/)**
+
 ## Apps I've built
 
 <img src="images/rituelme-built.png" width="100%" alt="rituelme app icon, a lotus. Skincare advice that starts with your own skin. Built.">
